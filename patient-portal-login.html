@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Portal Login — Sunshine Kids Pediatrics</title>
+  <meta name="description" content="Sign in to the Sunshine Kids Pediatrics patient portal demo.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40">
+            <circle cx="24" cy="24" r="11" fill="#FFC93C"/>
+            <g stroke="#FFC93C" stroke-width="3" stroke-linecap="round">
+              <line x1="24" y1="3"  x2="24" y2="9"/>
+              <line x1="24" y1="39" x2="24" y2="45"/>
+              <line x1="3"  y1="24" x2="9"  y2="24"/>
+              <line x1="39" y1="24" x2="45" y2="24"/>
+              <line x1="9"  y1="9"  x2="13" y2="13"/>
+              <line x1="35" y1="35" x2="39" y2="39"/>
+              <line x1="9"  y1="39" x2="13" y2="35"/>
+              <line x1="35" y1="13" x2="39" y2="9"/>
+            </g>
+            <circle cx="20" cy="22" r="1.8" fill="#5C4326"/>
+            <circle cx="28" cy="22" r="1.8" fill="#5C4326"/>
+            <path d="M19 27 q5 4 10 0" stroke="#5C4326" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>Sunshine Kids</strong>
+          <em>Pediatrics</em>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="insurance.html">Insurance</a></li>
+          <li><a href="resources.html">Patient Resources</a></li>
+          <li><a href="patient-portal-login.html" class="nav-cta" aria-current="page">Patient Portal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="container auth-wrap">
+
+      <div class="auth-card">
+        <div class="auth-head">
+          <span class="auth-icon" aria-hidden="true">🔒</span>
+          <h1>Patient Portal</h1>
+          <p>Sign in to see visit history, growth charts, and billing.</p>
+        </div>
+
+        <!-- Message slot for "signed out" / "please sign in" notices -->
+        <p class="auth-flash" id="auth-flash" role="status" hidden></p>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username"
+                   autocomplete="username" autocapitalize="none"
+                   spellcheck="false" required>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+                   autocomplete="current-password" required>
+          </div>
+
+          <p class="form-error" id="login-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-primary btn-block">Login</button>
+        </form>
+
+        <p class="demo-credentials">
+          <strong>Demo credentials:</strong> username <code>demo</code>,
+          password <code>demo123</code>
+        </p>
+
+        <p class="auth-foot">
+          Trouble signing in? Call us at <a href="tel:+15551234567">(555) 123‑4567</a>.
+        </p>
+      </div>
+
+      <aside class="auth-aside">
+        <h2>What's inside</h2>
+        <ul class="check-list">
+          <li>Growth charts and recent vitals</li>
+          <li>Visit history and provider notes</li>
+          <li>Current balance and online payment</li>
+          <li>Secure messaging with your care team</li>
+          <li>Vaccine records for school forms</li>
+        </ul>
+        <p class="auth-disclaimer">
+          <strong>Demo only.</strong> This portal is a practice mock-up with
+          made-up sample data. It contains no real patient information, and the
+          login is checked in the browser — it is not real authentication.
+        </p>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-col">
+        <div class="logo footer-logo">
+          <span class="logo-text">
+            <strong>Sunshine Kids</strong>
+            <em>Pediatrics</em>
+          </span>
+        </div>
+        <p class="footer-blurb">
+          Warm, expert pediatric care for newborns through teens.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit Us</h3>
+        <address>
+          1420 Meadowlark Lane, Suite 200<br>
+          Brightwater, CA 90210
+        </address>
+        <p>
+          <a href="tel:+15551234567">(555) 123‑4567</a><br>
+          <a href="mailto:hello@sunshinekidspeds.com">hello@sunshinekidspeds.com</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Office Hours</h3>
+        <dl class="hours">
+          <div><dt>Mon – Thu</dt><dd>8:00 am – 6:00 pm</dd></div>
+          <div><dt>Friday</dt><dd>8:00 am – 5:00 pm</dd></div>
+          <div><dt>Saturday</dt><dd>9:00 am – 1:00 pm</dd></div>
+          <div><dt>Sunday</dt><dd>Closed</dd></div>
+        </dl>
+        <p class="footer-note">After hours? Our nurse line is open 24/7.</p>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Sunshine Kids Pediatrics. All rights reserved.</p>
+      <p class="footer-demo">Demo site — not a real clinic.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="portal.js"></script>
+</body>
+</html>

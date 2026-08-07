@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Resources — Sunshine Kids Pediatrics</title>
+  <meta name="description" content="Forms and policies, the childhood vaccine schedule, and answers to frequently asked questions.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40">
+            <circle cx="24" cy="24" r="11" fill="#FFC93C"/>
+            <g stroke="#FFC93C" stroke-width="3" stroke-linecap="round">
+              <line x1="24" y1="3"  x2="24" y2="9"/>
+              <line x1="24" y1="39" x2="24" y2="45"/>
+              <line x1="3"  y1="24" x2="9"  y2="24"/>
+              <line x1="39" y1="24" x2="45" y2="24"/>
+              <line x1="9"  y1="9"  x2="13" y2="13"/>
+              <line x1="35" y1="35" x2="39" y2="39"/>
+              <line x1="9"  y1="39" x2="13" y2="35"/>
+              <line x1="35" y1="13" x2="39" y2="9"/>
+            </g>
+            <circle cx="20" cy="22" r="1.8" fill="#5C4326"/>
+            <circle cx="28" cy="22" r="1.8" fill="#5C4326"/>
+            <path d="M19 27 q5 4 10 0" stroke="#5C4326" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>Sunshine Kids</strong>
+          <em>Pediatrics</em>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="insurance.html">Insurance</a></li>
+          <li><a href="resources.html" class="is-active" aria-current="page">Patient Resources</a></li>
+          <li><a href="patient-portal-login.html" class="nav-cta">Patient Portal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Patient Resources</p>
+        <h1>Paperwork, schedules, and straight answers.</h1>
+        <p class="page-hero-sub">
+          Everything we get asked for most often, in one place — so you can handle
+          it before you're standing at the front desk with a toddler on your hip.
+        </p>
+
+        <nav class="jump-links" aria-label="Sections on this page">
+          <a href="#forms">Forms &amp; Policies</a>
+          <a href="#vaccines">Vaccine Schedule</a>
+          <a href="#faqs">FAQs</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Forms & policies -->
+    <section class="section" id="forms">
+      <div class="container">
+        <header class="section-head">
+          <h2>Forms &amp; policies</h2>
+          <p>Download, fill out at home, and bring them in — or submit through the portal.</p>
+        </header>
+
+        <div class="resource-grid">
+
+          <div class="resource-group">
+            <h3>New patient packet</h3>
+            <ul class="doc-list">
+              <li><a href="#">Patient registration form <span class="doc-meta">PDF · 2 pages</span></a></li>
+              <li><a href="#">Health history questionnaire <span class="doc-meta">PDF · 3 pages</span></a></li>
+              <li><a href="#">Insurance &amp; financial agreement <span class="doc-meta">PDF · 1 page</span></a></li>
+              <li><a href="#">Records release request <span class="doc-meta">PDF · 1 page</span></a></li>
+            </ul>
+          </div>
+
+          <div class="resource-group">
+            <h3>School &amp; sports</h3>
+            <ul class="doc-list">
+              <li><a href="#">Sports physical clearance form <span class="doc-meta">PDF · 2 pages</span></a></li>
+              <li><a href="#">Medication authorization for school <span class="doc-meta">PDF · 1 page</span></a></li>
+              <li><a href="#">Asthma action plan <span class="doc-meta">PDF · 1 page</span></a></li>
+              <li><a href="#">Allergy &amp; epinephrine plan <span class="doc-meta">PDF · 1 page</span></a></li>
+            </ul>
+          </div>
+
+          <div class="resource-group">
+            <h3>Office policies</h3>
+            <ul class="doc-list">
+              <li><a href="#">Notice of privacy practices (HIPAA) <span class="doc-meta">PDF</span></a></li>
+              <li><a href="#">Appointment &amp; no-show policy <span class="doc-meta">PDF</span></a></li>
+              <li><a href="#">Prescription refill policy <span class="doc-meta">PDF</span></a></li>
+              <li><a href="#">Consent to treat a minor <span class="doc-meta">PDF</span></a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <p class="fine-print">Demo site — the download links above are placeholders and don't point to real files yet.</p>
+      </div>
+    </section>
+
+    <!-- Vaccine schedule -->
+    <section class="section section-alt" id="vaccines">
+      <div class="container">
+        <header class="section-head">
+          <h2>Vaccine schedule</h2>
+          <p>We follow the CDC and American Academy of Pediatrics immunization schedule.</p>
+        </header>
+
+        <div class="table-wrap">
+          <table class="schedule">
+            <caption>Typical childhood immunizations by visit age</caption>
+            <thead>
+              <tr>
+                <th scope="col">Age</th>
+                <th scope="col">Vaccines usually given</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Birth</th><td>HepB (dose 1)</td></tr>
+              <tr><th scope="row">2 months</th><td>DTaP, IPV, Hib, PCV, RV, HepB (dose 2)</td></tr>
+              <tr><th scope="row">4 months</th><td>DTaP, IPV, Hib, PCV, RV</td></tr>
+              <tr><th scope="row">6 months</th><td>DTaP, Hib, PCV, RV, HepB (dose 3), first flu shot</td></tr>
+              <tr><th scope="row">12–15 months</th><td>MMR, Varicella, HepA, Hib booster, PCV booster</td></tr>
+              <tr><th scope="row">4–6 years</th><td>DTaP, IPV, MMR, Varicella (school-entry boosters)</td></tr>
+              <tr><th scope="row">11–12 years</th><td>Tdap, HPV series, Meningococcal ACWY</td></tr>
+              <tr><th scope="row">16–18 years</th><td>MenACWY booster, MenB (discuss with provider)</td></tr>
+              <tr><th scope="row">Every fall</th><td>Influenza, ages 6 months and up</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="notice">
+          <span class="notice-icon" aria-hidden="true">💛</span>
+          <div>
+            <h3>Behind on shots, or unsure?</h3>
+            <p>
+              Catch-up schedules exist for almost every vaccine, and there's no
+              lecture waiting for you here. Bring whatever records you have and
+              we'll build a plan that works for your family. Questions are always
+              welcome — that's what the visit is for.
+            </p>
+          </div>
+        </div>
+
+        <p class="fine-print">
+          Simplified for this demo. Your child's actual schedule depends on their
+          history and health — your provider will confirm it at each visit.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section" id="faqs">
+      <div class="container">
+        <header class="section-head">
+          <h2>Frequently asked questions</h2>
+          <p>Click any question to expand the answer.</p>
+        </header>
+
+        <div class="faq">
+
+          <details>
+            <summary>How do I get a same-day sick appointment?</summary>
+            <p>
+              Call the office at (555) 123‑4567 as early as you can — the line opens
+              at 8:00 am. We hold slots open every weekday morning for sick visits.
+              If you call before noon, we can almost always see your child that day.
+            </p>
+          </details>
+
+          <details>
+            <summary>What do I do if my child is sick after hours?</summary>
+            <p>
+              Call our main number and follow the prompt for the nurse line. It's
+              staffed 24/7 by pediatric nurses who can advise you and reach the
+              on-call provider if needed. For anything urgent — trouble breathing,
+              a seizure, a serious injury — call 911 instead.
+            </p>
+          </details>
+
+          <details>
+            <summary>How do I request a prescription refill?</summary>
+            <p>
+              The fastest way is through the Patient Portal, or ask your pharmacy to
+              send us the request. Please allow two business days. Refills for
+              controlled medications, like ADHD prescriptions, require a recent
+              office visit.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I get my child's records transferred to you?</summary>
+            <p>
+              Yes. Fill out the records release request in the forms section above
+              and we'll contact your previous practice. Transfers usually take one
+              to three weeks, so it's worth starting before your first visit.
+            </p>
+          </details>
+
+          <details>
+            <summary>Do you see patients for college and camp forms?</summary>
+            <p>
+              We do. Bring the form to any well visit and we'll complete it while
+              you're here at no extra charge. If you need a form completed without
+              a visit, drop it off and allow five business days.
+            </p>
+          </details>
+
+          <details>
+            <summary>What's your no-show policy?</summary>
+            <p>
+              Please give us 24 hours' notice if you need to cancel — someone else
+              is almost certainly waiting for that slot. We don't charge for a first
+              missed appointment, but repeated no-shows may incur a $35 fee.
+            </p>
+          </details>
+
+          <details>
+            <summary>Do you offer virtual visits?</summary>
+            <p>
+              Yes, for concerns that don't need a hands-on exam: rashes, pink eye,
+              medication follow-ups, and behavioral check-ins. Evening slots are
+              available on weekdays. See the
+              <a href="services.html">Services</a> page for details.
+            </p>
+          </details>
+
+          <details>
+            <summary>At what age should my teen start seeing an adult doctor?</summary>
+            <p>
+              We care for patients through age 21, and we'll help with the handoff
+              when the time comes. Starting around 14, we spend part of each visit
+              alone with your teen to help them build their own comfort talking to
+              a provider.
+            </p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2>Still have a question?</h2>
+          <p>Our front desk is happy to help — no question is too small.</p>
+        </div>
+        <a href="#" class="btn btn-primary btn-lg">Book an Appointment</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-col">
+        <div class="logo footer-logo">
+          <span class="logo-text">
+            <strong>Sunshine Kids</strong>
+            <em>Pediatrics</em>
+          </span>
+        </div>
+        <p class="footer-blurb">
+          Warm, expert pediatric care for newborns through teens.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit Us</h3>
+        <address>
+          1420 Meadowlark Lane, Suite 200<br>
+          Brightwater, CA 90210
+        </address>
+        <p>
+          <a href="tel:+15551234567">(555) 123‑4567</a><br>
+          <a href="mailto:hello@sunshinekidspeds.com">hello@sunshinekidspeds.com</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Office Hours</h3>
+        <dl class="hours">
+          <div><dt>Mon – Thu</dt><dd>8:00 am – 6:00 pm</dd></div>
+          <div><dt>Friday</dt><dd>8:00 am – 5:00 pm</dd></div>
+          <div><dt>Saturday</dt><dd>9:00 am – 1:00 pm</dd></div>
+          <div><dt>Sunday</dt><dd>Closed</dd></div>
+        </dl>
+        <p class="footer-note">After hours? Our nurse line is open 24/7.</p>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Sunshine Kids Pediatrics. All rights reserved.</p>
+      <p class="footer-demo">Demo site — not a real clinic.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

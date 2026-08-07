@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Dashboard — Sunshine Kids Pediatrics</title>
+  <meta name="description" content="Patient portal dashboard demo with sample data.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40">
+            <circle cx="24" cy="24" r="11" fill="#FFC93C"/>
+            <g stroke="#FFC93C" stroke-width="3" stroke-linecap="round">
+              <line x1="24" y1="3"  x2="24" y2="9"/>
+              <line x1="24" y1="39" x2="24" y2="45"/>
+              <line x1="3"  y1="24" x2="9"  y2="24"/>
+              <line x1="39" y1="24" x2="45" y2="24"/>
+              <line x1="9"  y1="9"  x2="13" y2="13"/>
+              <line x1="35" y1="35" x2="39" y2="39"/>
+              <line x1="9"  y1="39" x2="13" y2="35"/>
+              <line x1="35" y1="13" x2="39" y2="9"/>
+            </g>
+            <circle cx="20" cy="22" r="1.8" fill="#5C4326"/>
+            <circle cx="28" cy="22" r="1.8" fill="#5C4326"/>
+            <path d="M19 27 q5 4 10 0" stroke="#5C4326" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>Sunshine Kids</strong>
+          <em>Pediatrics</em>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="providers.html">Providers</a></li>
+          <li><a href="insurance.html">Insurance</a></li>
+          <li><a href="resources.html">Patient Resources</a></li>
+          <li><a href="patient-portal-login.html" class="nav-cta" aria-current="page">Patient Portal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Welcome bar -->
+    <section class="welcome-bar">
+      <div class="container welcome-inner">
+        <div class="welcome-who">
+          <span class="welcome-avatar" aria-hidden="true">EJ</span>
+          <div>
+            <p class="welcome-greeting">Welcome back,</p>
+            <h1>Emma Johnson</h1>
+            <p class="welcome-meta">
+              <span>Age 7</span>
+              <span>DOB 03/12/2019</span>
+              <span>Chart #SK‑40817</span>
+              <span>Provider: Dr. Elena Marquez</span>
+            </p>
+          </div>
+        </div>
+        <button type="button" class="btn btn-logout" id="logout-btn">Log out</button>
+      </div>
+    </section>
+
+    <p class="demo-banner">
+      <strong>Demo dashboard.</strong> Every value on this page is made-up sample
+      data for a fictional patient.
+    </p>
+
+    <!-- Vitals -->
+    <section class="section dash-section" id="vitals">
+      <div class="container">
+        <header class="dash-head">
+          <h2>Vitals</h2>
+          <p>Recorded at her 7-year well-child visit on May 12, 2026.</p>
+        </header>
+
+        <div class="stat-tiles">
+          <div class="stat-tile">
+            <p class="stat-label">Height</p>
+            <p class="stat-value">48.9 <span class="stat-unit">in</span></p>
+            <p class="stat-sub">124.2 cm · 62nd percentile</p>
+          </div>
+          <div class="stat-tile">
+            <p class="stat-label">Weight</p>
+            <p class="stat-value">51.2 <span class="stat-unit">lb</span></p>
+            <p class="stat-sub">23.2 kg · 58th percentile</p>
+          </div>
+          <div class="stat-tile">
+            <p class="stat-label">BMI</p>
+            <p class="stat-value">15.1</p>
+            <p class="stat-sub">Healthy weight range</p>
+          </div>
+          <div class="stat-tile">
+            <p class="stat-label">Blood pressure</p>
+            <p class="stat-value">96/60</p>
+            <p class="stat-sub">Normal for age &amp; height</p>
+          </div>
+        </div>
+
+        <!-- Growth charts: two plots, one measure each (never a shared y-axis) -->
+        <div class="charts-row">
+
+          <figure class="chart-card">
+            <figcaption class="chart-head">
+              <h3>Height over time</h3>
+              <p>Inches, measured at each well-child visit</p>
+            </figcaption>
+            <div class="chart-figure">
+              <canvas id="height-chart" role="img"
+                      aria-label="Line chart of Emma's height in inches from age 3 to age 7, rising from 38.2 to 48.9 inches, tracking just above the 50th percentile reference line."></canvas>
+            </div>
+          </figure>
+
+          <figure class="chart-card">
+            <figcaption class="chart-head">
+              <h3>Weight over time</h3>
+              <p>Pounds, measured at each well-child visit</p>
+            </figcaption>
+            <div class="chart-figure">
+              <canvas id="weight-chart" role="img"
+                      aria-label="Line chart of Emma's weight in pounds from age 3 to age 7, rising from 31.5 to 51.2 pounds, tracking just above the 50th percentile reference line."></canvas>
+            </div>
+          </figure>
+
+        </div>
+
+        <p class="chart-fallback" id="chart-fallback" hidden>
+          The growth charts need the Chart.js library from a CDN, which couldn't be
+          reached. The same numbers are in the data table below.
+        </p>
+
+        <!-- Table view twin: every plotted value is readable without the chart -->
+        <div class="table-toggle-row">
+          <button type="button" class="btn btn-ghost btn-sm" id="table-toggle"
+                  aria-expanded="false" aria-controls="growth-table">
+            Show data table
+          </button>
+        </div>
+
+        <div class="table-wrap table-view" id="growth-table" hidden>
+          <table class="schedule growth-table">
+            <caption>Growth measurements by visit age, with the 50th-percentile reference</caption>
+            <thead>
+              <tr>
+                <th scope="col">Visit age</th>
+                <th scope="col">Height (in)</th>
+                <th scope="col">50th pct (in)</th>
+                <th scope="col">Weight (lb)</th>
+                <th scope="col">50th pct (lb)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Age 3</th><td>38.2</td><td>37.5</td><td>31.5</td><td>30.8</td></tr>
+              <tr><th scope="row">Age 4</th><td>41.0</td><td>40.3</td><td>35.8</td><td>34.9</td></tr>
+              <tr><th scope="row">Age 5</th><td>43.8</td><td>42.9</td><td>40.5</td><td>39.5</td></tr>
+              <tr><th scope="row">Age 6</th><td>46.4</td><td>45.6</td><td>45.5</td><td>44.1</td></tr>
+              <tr><th scope="row">Age 7</th><td>48.9</td><td>48.1</td><td>51.2</td><td>49.6</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit history -->
+    <section class="section section-alt dash-section" id="visits">
+      <div class="container">
+        <header class="dash-head">
+          <h2>Visit history</h2>
+          <p>Your three most recent appointments.</p>
+        </header>
+
+        <ul class="visit-list">
+          <li class="visit">
+            <div class="visit-date">
+              <span class="visit-month">May</span>
+              <span class="visit-day">12</span>
+              <span class="visit-year">2026</span>
+            </div>
+            <div class="visit-body">
+              <h3>Well-child visit — age 7</h3>
+              <p class="visit-provider">Dr. Elena Marquez, MD</p>
+              <p class="visit-note">
+                Routine checkup. Growth and development on track, vision and
+                hearing screening normal. Next well visit due May 2027.
+              </p>
+            </div>
+            <span class="visit-status status-done">Completed</span>
+          </li>
+
+          <li class="visit">
+            <div class="visit-date">
+              <span class="visit-month">Feb</span>
+              <span class="visit-day">03</span>
+              <span class="visit-year">2026</span>
+            </div>
+            <div class="visit-body">
+              <h3>Sick visit — sore throat &amp; fever</h3>
+              <p class="visit-provider">Priya Chandra, CPNP</p>
+              <p class="visit-note">
+                Rapid strep test negative. Likely viral; advised fluids, rest, and
+                acetaminophen as needed. Resolved without follow-up.
+              </p>
+            </div>
+            <span class="visit-status status-done">Completed</span>
+          </li>
+
+          <li class="visit">
+            <div class="visit-date">
+              <span class="visit-month">Oct</span>
+              <span class="visit-day">17</span>
+              <span class="visit-year">2025</span>
+            </div>
+            <div class="visit-body">
+              <h3>Flu shot &amp; school form</h3>
+              <p class="visit-provider">Dr. Julian Okafor, DO</p>
+              <p class="visit-note">
+                Seasonal influenza vaccine given, left deltoid. School health form
+                completed and sent to Meadowlark Elementary.
+              </p>
+            </div>
+            <span class="visit-status status-done">Completed</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Billing -->
+    <section class="section dash-section" id="billing">
+      <div class="container">
+        <header class="dash-head">
+          <h2>Billing</h2>
+          <p>Statement of April 30, 2026.</p>
+        </header>
+
+        <div class="billing-layout">
+
+          <div class="billing-card">
+            <p class="billing-label">Outstanding balance</p>
+            <p class="billing-amount" id="balance-amount">$45.00</p>
+            <p class="billing-due" id="balance-due">Due by August 31, 2026</p>
+
+            <button type="button" class="btn btn-primary btn-block" id="pay-btn">
+              Pay now
+            </button>
+
+            <p class="pay-message" id="pay-message" role="status" hidden></p>
+
+            <p class="billing-fine">
+              Demo only — no card is collected and no payment is processed.
+            </p>
+          </div>
+
+          <div class="billing-detail">
+            <h3>What this balance is for</h3>
+            <div class="table-wrap">
+              <table class="schedule billing-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Date</th>
+                    <th scope="col">Description</th>
+                    <th scope="col">Amount</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">May 12, 2026</th>
+                    <td>Well-child visit — office copay</td>
+                    <td>$25.00</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Feb 3, 2026</th>
+                    <td>Rapid strep test — patient responsibility</td>
+                    <td>$20.00</td>
+                  </tr>
+                  <tr class="billing-total">
+                    <th scope="row" colspan="2">Total due</th>
+                    <td>$45.00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="billing-help">
+              Questions about a charge? Call our billing coordinator at
+              <a href="tel:+15551234580">(555) 123‑4580</a> or see the
+              <a href="insurance.html">Insurance &amp; Billing</a> page.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-col">
+        <div class="logo footer-logo">
+          <span class="logo-text">
+            <strong>Sunshine Kids</strong>
+            <em>Pediatrics</em>
+          </span>
+        </div>
+        <p class="footer-blurb">
+          Warm, expert pediatric care for newborns through teens.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit Us</h3>
+        <address>
+          1420 Meadowlark Lane, Suite 200<br>
+          Brightwater, CA 90210
+        </address>
+        <p>
+          <a href="tel:+15551234567">(555) 123‑4567</a><br>
+          <a href="mailto:hello@sunshinekidspeds.com">hello@sunshinekidspeds.com</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Office Hours</h3>
+        <dl class="hours">
+          <div><dt>Mon – Thu</dt><dd>8:00 am – 6:00 pm</dd></div>
+          <div><dt>Friday</dt><dd>8:00 am – 5:00 pm</dd></div>
+          <div><dt>Saturday</dt><dd>9:00 am – 1:00 pm</dd></div>
+          <div><dt>Sunday</dt><dd>Closed</dd></div>
+        </dl>
+        <p class="footer-note">After hours? Our nurse line is open 24/7.</p>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Sunshine Kids Pediatrics. All rights reserved.</p>
+      <p class="footer-demo">Demo site — not a real clinic.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+  <script src="portal.js"></script>
+</body>
+</html>

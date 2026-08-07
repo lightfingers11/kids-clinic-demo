@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem C:\\\\Users\\\\Yoge\\\\Desktop\\\\kids-clinic-demo | Select-Object Name, @{n='KB';e={[math]::Round\\($_.Length/1KB,1\\)}})"
+    ]
+  }
+}
